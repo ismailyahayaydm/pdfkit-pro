@@ -1,0 +1,6 @@
+{
+  "name": "PDFKit Pro",
+  "description": "All-in-One Browser-Based PDF Tools SaaS built with React, Tailwind CSS, pdf-lib, and pdfjs-dist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
